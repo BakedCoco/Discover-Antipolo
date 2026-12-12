@@ -1,0 +1,1 @@
+Good day po maam! To use please open the index.html file preferably on a desktop.
